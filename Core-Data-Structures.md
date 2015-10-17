@@ -1,4 +1,4 @@
-Arrays
+### Arrays
 **Definition**
 
 An array is a contiguous, linear form of storage where each element is accessible by an index.  
@@ -19,7 +19,7 @@ An array is a contiguous, linear form of storage where each element is accessibl
 **Resources**
 
 ***
-Hashtables
+### Hashtables
 **Definition**
 
 
@@ -47,7 +47,7 @@ Linked Lists
 **Resources**
 
 ***
-Stacks
+### Stacks
 **Definition**
 
 
@@ -61,7 +61,7 @@ Stacks
 **Resources**
 
 ***
-Queues
+### Queues
 **Definition**
 
 
