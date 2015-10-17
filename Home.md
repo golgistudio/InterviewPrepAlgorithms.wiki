@@ -7,12 +7,12 @@ Each data structure and algorithm is described as follows:
 4. Resources
 5. Examples
 
-| [Core Data Structures ](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Core-Data-Structures)        | [Graphs](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Graphs)               | [Recursion](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Recursion)  |
+| [Core Data Structures ](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Core-Data-Structures)        | [Graphs & Trees](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Graphs)               | [Recursion](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Recursion)  |
 | ------------- |:-------------:| -----:|
-| Arrays    | Trees |  Backtracking|
-| Stacks      | Heaps      |    |
-| Queues      |     |    |
-| Linked Lists |     |     |
+| Arrays    | Graphs |  Backtracking|
+| Stacks      | Trees      |    |
+| Queues      | Binary Trees    |    |
+| Linked Lists | Heaps    |     |
 | Hashtables |     |    |
 
 | [Search ](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Search)        | [Sort](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Sort)               | [Line Sweep](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/LineSweep)  |
