@@ -1,7 +1,24 @@
-Welcome to the InterviewPrepAlgorithms wiki!
+Welcome to the Interview Prep Wiki
 
-| Tables        | Are           | Cool  |
+Each data structure and algorithm is described as follows:
+1. Definition
+2. Key Concepts
+3. Techniques
+4. Resources
+5. Examples
+
+| [Core Data Structures ](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Arrays)        | [Graphs](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Stacks)               | [Recursion](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/LinkedList)  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Arrays    | Trees |  Backtracking|
+| Stacks      | Heaps      |    |
+| Queues      |     |    |
+| Linked Lists |     |     |
+| Hashtables |     |    |
+
+| [Search ](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Search)        | [Sort](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Sort)               | [Line Sweep](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/LineSweep)  |
+| ------------- |:-------------:| -----:|
+| Arrays    |  |  |
+| Stacks      |       |    |
+| Queues      |     |    |
+| Linked Lists |     |     |
+| Hashtables |     |    |
