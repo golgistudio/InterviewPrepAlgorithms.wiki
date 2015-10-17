@@ -1,18 +1,43 @@
-### Quick
+### Quick Sort
+
+Quick Sort selects an element as a pivot and partitions the smaller elements to the left of the pivot and the larger elements to the right of the pivot.
+
+1) Select a pivot (e.g. first, last, random or median element)
+2) 
+
 **Definition**
 
-# choose pivot
-swap a[1,rand(1,n)]
-
-# 2-way partition
-k = 1
-for i = 2:n, if a[i] < a[1], swap a[++k,i]
-swap a[1,k]
-→ invariant: a[1..k-1] < a[k] <= a[k+1..n]
-
-# recursive sorts
-sort a[1..k-1]
-sort a[k+1,n]
+    /* This function takes last element as pivot, places the pivot element at its
+    correct position in sorted array, and places all smaller (smaller than pivot)
+    to left of pivot and all greater elements to right of pivot */
+    int partition (int arr[], int l, int h)
+    {
+       int x = arr[h];    // pivot
+       int i = (l - 1);  // Index of smaller element
+ 
+       for (int j = l; j <= h- 1; j++)
+       {
+           // If current element is smaller than or equal to pivot 
+           if (arr[j] <= x)
+           {
+                i++;    // increment index of smaller element
+                swap(&arr[i], &arr[j]);  // Swap current element with index
+           }
+       }
+       swap(&arr[i + 1], &arr[h]);  
+       return (i + 1);
+    }
+ 
+    /* arr[] --> Array to be sorted, l  --> Starting index, h  --> Ending index */
+    void quickSort(int arr[], int l, int h)
+    {
+        if (l < h)
+        {
+            int p = partition(arr, l, h); /* Partitioning index */
+            quickSort(arr, l, p - 1);
+            quickSort(arr, p + 1, h);
+        }
+    }
 
 **Key Concepts**
 * 
@@ -22,7 +47,7 @@ sort a[k+1,n]
 **Techniques**
 
 **Resources**
-
+[GeeksForGeeks](http://geeksquiz.com/quick-sort/)
 ***
 ### Bubble
 **Definition**
