@@ -33,7 +33,7 @@ An array is a contiguous, linear form of storage where each element is accessibl
 **Resources**
 
 ***
-Linked Lists
+### Linked Lists
 **Definition**
 
 
