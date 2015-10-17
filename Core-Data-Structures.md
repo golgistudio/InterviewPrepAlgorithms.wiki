@@ -1,3 +1,4 @@
+Arrays
 **Definition**
 
 An array is a contiguous, linear form of storage where each element is accessible by an index.  
@@ -16,3 +17,61 @@ An array is a contiguous, linear form of storage where each element is accessibl
 **Techniques**
 
 **Resources**
+
+***
+Hashtables
+**Definition**
+
+
+**Key Concepts**
+* 
+
+**Examples**
+
+**Techniques**
+
+**Resources**
+
+***
+Linked Lists
+**Definition**
+
+
+**Key Concepts**
+* 
+
+**Examples**
+
+**Techniques**
+
+**Resources**
+
+***
+Stacks
+**Definition**
+
+
+**Key Concepts**
+* 
+
+**Examples**
+
+**Techniques**
+
+**Resources**
+
+***
+Queues
+**Definition**
+
+
+**Key Concepts**
+* 
+
+**Examples**
+
+**Techniques**
+
+**Resources**
+
+***
