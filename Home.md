@@ -17,8 +17,9 @@ Each data structure and algorithm is described as follows:
 
 | [Search ](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Search)        | [Sort](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/Sort)               | [Line Sweep](https://github.com/golgistudio/InterviewPrepAlgorithms/wiki/LineSweep)  |
 | ------------- |:-------------:| -----:|
-| Arrays    |  |  |
-| Stacks      |       |    |
-| Queues      |     |    |
-| Linked Lists |     |     |
-| Hashtables |     |    |
+| Binary   |  Quick|  |
+| Breadth First (BFS)      |Bubble       |    |
+| Depth First (DFS)      |Merge    |    |
+|  |Selection     |     |
+|  |Insertion     |    |
+| |Radix     |    |
