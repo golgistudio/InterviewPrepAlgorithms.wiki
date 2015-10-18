@@ -3,7 +3,8 @@
 Quick Sort selects an element as a pivot and partitions the smaller elements to the left of the pivot and the larger elements to the right of the pivot.
 
 1) Select a pivot (e.g. first, last, random or median element)
-2) 
+2) Partition the array (e.g. move values smaller than the selected pivot to the left and values larger than the pivot to the right)
+3) Repeat steps 1 and 2 for each half of the array
 
 **Definition**
 
