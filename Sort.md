@@ -2,43 +2,77 @@
 
 Quick Sort selects an element as a pivot and partitions the smaller elements to the left of the pivot and the larger elements to the right of the pivot.
 
-1) Select a pivot (e.g. first, last, random or median element)
-2) Partition the array (e.g. move values smaller than the selected pivot to the left and values larger than the pivot to the right)
-3) Repeat steps 1 and 2 for each half of the array
+1. Select a pivot (e.g. first, last, random or median element)
+2. Partition the array (e.g. move values smaller than the selected pivot to the left and values larger than the pivot to the right)
+3. Continue repeating steps 1 and 2 for each half of the array.
+4. End condition -  The array is sorted when the start index of the sub-array to be sorted is greater than or equal to the end index.
 
-**Definition**
+``
+     // Swap values
+     function swap(numArray, index1, index2) {
+         "use strict";
+         var val = numArray[index1];
+         numArray[index1] = numArray[index2];
+         numArray[index2] = val;
+     };
 
-    /* This function takes last element as pivot, places the pivot element at its
-    correct position in sorted array, and places all smaller (smaller than pivot)
-    to left of pivot and all greater elements to right of pivot */
-    int partition (int arr[], int l, int h)
-    {
-       int x = arr[h];    // pivot
-       int i = (l - 1);  // Index of smaller element
- 
-       for (int j = l; j <= h- 1; j++)
-       {
-           // If current element is smaller than or equal to pivot 
-           if (arr[j] <= x)
-           {
-                i++;    // increment index of smaller element
-                swap(&arr[i], &arr[j]);  // Swap current element with index
-           }
-       }
-       swap(&arr[i + 1], &arr[h]);  
-       return (i + 1);
-    }
- 
-    /* arr[] --> Array to be sorted, l  --> Starting index, h  --> Ending index */
-    void quickSort(int arr[], int l, int h)
-    {
-        if (l < h)
-        {
-            int p = partition(arr, l, h); /* Partitioning index */
-            quickSort(arr, l, p - 1);
-            quickSort(arr, p + 1, h);
+     function getPivotIdx(start, end, pivotType) {
+       var pivotIdx = end;
+       switch (pivotType) {
+          case "end": pivotIdx = end;
+            break;
+          case "start": pivotIdx = start;
+            break;
+          case "middle": pivotIdx = Math.round((end - start)/2);
+            break;  
         }
-    }
+        return pivotIdx;
+     }
+
+     function partition(numArray, start, end, pivotIdx) {
+        "use strict";
+        var x = numArray[pivotIdx]; // pivot
+        var i = (start - 1); // Index of smaller element
+        var last = end - 1;
+
+        for (var j = start; j <= last; j++) {
+        // If current element is smaller than or equal to pivot 
+        if (numArray[j] <= x) {
+            i++; // increment index of smaller element
+           var action = "partition - swap";
+           outputStep(stepNum, numArray, i, j, action);
+           stepNum++;
+           swap(numArray, i, j); // Swap current element with index
+        }
+      }
+      i++;
+      var action = "end partition - swap";
+      outputStep(stepNum, numArray, i, j, action);
+      stepNum++;
+      swap(numArray, i, end);
+      return (i);
+     }
+
+     /* arr[] --> Array to be sorted, l  --> Starting index, h  --> Ending index */
+     var stepNum = 1;
+
+     function quickSort(numArray, start, end, pivotType) {
+        "use strict";
+       if (start < end) {
+          var pivotIdx = getPivotIdx(start, end, pivotType);
+          var action = "array[" + pivotIdx + "] = " + numArray[pivotIdx];
+          outputStep(stepNum, numArray, start, end, action);
+          stepNum++;
+          pivotIdx = partition(numArray, start, end, end); /* Partitioning index */
+          quickSort(numArray, start, pivotIdx - 1, pivotType);
+          quickSort(numArray, pivotIdx + 1, end, pivotType);
+       } else {
+           var action = "Done";
+           outputStep(stepNum, numArray, start, end, action);
+           stepNum++;
+        }
+     }
+ 
 
 **Key Concepts**
 * 
