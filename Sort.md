@@ -8,9 +8,7 @@ Quick Sort selects an element as a pivot and partitions the smaller elements to 
 4. End condition -  The array is sorted when the start index of the sub-array to be sorted is greater than or equal to the end index.
 
 ``
-     // Swap values
      function swap(numArray, index1, index2) {
-         "use strict";
          var val = numArray[index1];
          numArray[index1] = numArray[index2];
          numArray[index2] = val;
@@ -30,50 +28,31 @@ Quick Sort selects an element as a pivot and partitions the smaller elements to 
      }
 
      function partition(numArray, start, end, pivotIdx) {
-        "use strict";
         var x = numArray[pivotIdx]; // pivot
         var i = (start - 1); // Index of smaller element
         var last = end - 1;
 
         for (var j = start; j <= last; j++) {
-        // If current element is smaller than or equal to pivot 
-        if (numArray[j] <= x) {
-            i++; // increment index of smaller element
-           var action = "partition - swap";
-           outputStep(stepNum, numArray, i, j, action);
-           stepNum++;
-           swap(numArray, i, j); // Swap current element with index
+            // If current element is smaller than or equal to pivot 
+            if (numArray[j] <= x) {
+                i++; // increment index of smaller element
+                swap(numArray, i, j); // Swap current element with index
+            }
         }
-      }
-      i++;
-      var action = "end partition - swap";
-      outputStep(stepNum, numArray, i, j, action);
-      stepNum++;
-      swap(numArray, i, end);
-      return (i);
+        i++;
+        swap(numArray, i, end);
+       return (i);
      }
-
-     /* arr[] --> Array to be sorted, l  --> Starting index, h  --> Ending index */
-     var stepNum = 1;
 
      function quickSort(numArray, start, end, pivotType) {
-        "use strict";
-       if (start < end) {
-          var pivotIdx = getPivotIdx(start, end, pivotType);
-          var action = "array[" + pivotIdx + "] = " + numArray[pivotIdx];
-          outputStep(stepNum, numArray, start, end, action);
-          stepNum++;
-          pivotIdx = partition(numArray, start, end, end); /* Partitioning index */
-          quickSort(numArray, start, pivotIdx - 1, pivotType);
-          quickSort(numArray, pivotIdx + 1, end, pivotType);
-       } else {
-           var action = "Done";
-           outputStep(stepNum, numArray, start, end, action);
-           stepNum++;
-        }
+         if (start < end) {
+             var pivotIdx = getPivotIdx(start, end, pivotType);
+             pivotIdx = partition(numArray, start, end, end); 
+             quickSort(numArray, start, pivotIdx - 1, pivotType);
+             quickSort(numArray, pivotIdx + 1, end, pivotType);
+          } 
      }
  
-
 **Key Concepts**
 * 
 
