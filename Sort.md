@@ -8,6 +8,16 @@ Quick Sort selects an element as a pivot and partitions the smaller elements to 
 4. End condition -  The array is sorted when the start index of the sub-array to be sorted is greater than or equal to the end index.
 
 ``
+
+     function quickSort(numArray, start, end, pivotType) {
+         if (start < end) {
+             var pivotIdx = getPivotIdx(start, end, pivotType);
+             pivotIdx = partition(numArray, start, end, end); 
+             quickSort(numArray, start, pivotIdx - 1, pivotType);
+             quickSort(numArray, pivotIdx + 1, end, pivotType);
+          } 
+     }
+
      function swap(numArray, index1, index2) {
          var val = numArray[index1];
          numArray[index1] = numArray[index2];
@@ -44,14 +54,7 @@ Quick Sort selects an element as a pivot and partitions the smaller elements to 
        return (i);
      }
 
-     function quickSort(numArray, start, end, pivotType) {
-         if (start < end) {
-             var pivotIdx = getPivotIdx(start, end, pivotType);
-             pivotIdx = partition(numArray, start, end, end); 
-             quickSort(numArray, start, pivotIdx - 1, pivotType);
-             quickSort(numArray, pivotIdx + 1, end, pivotType);
-          } 
-     }
+     
  
 **Key Concepts**
 * 
