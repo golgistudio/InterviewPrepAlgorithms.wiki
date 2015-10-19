@@ -68,7 +68,7 @@ Quick Sort selects an element as a pivot and partitions the smaller elements to 
 ***
 ### Bubble
 **Definition**
-Walk the array and swap items that are not in order.  
+A Bubble Sort does multiple passes traversing the array and swapping items that are not in order.  
 
 for i = 1:n,
     swapped = false
@@ -90,7 +90,7 @@ end
 
 ***
 ### Merge
-**Definition**
+A Merge sort divides the array into halves and then continues to divide each sub array into halves until it can't be divided any further.  Then it sorts the halves and merges them back together.
 
 # split in half
 m = n / 2
@@ -100,14 +100,7 @@ sort a[1..m]
 sort a[m+1..n]
 
 # merge sorted sub-arrays using temp array
-b = copy of a[1..m]
-i = 1, j = m+1, k = 1
-while i <= m and j <= n,
-    a[k++] = (a[j] < b[i]) ? a[j++] : b[i++]
-    → invariant: a[1..k] in final position
-while i <= m,
-    a[k++] = b[i++]
-    → invariant: a[1..k] in final position
+
 **Key Concepts**
 * 
 
@@ -116,17 +109,14 @@ while i <= m,
 **Techniques**
 
 **Resources**
+[GeeksforGeeks](http://geeksquiz.com/merge-sort/)
 
 ***
 ### Selection
+Selection sort traverses the array with a sliding window and finds the smallest element in the window and swaps it with the first element of the window.
+
 **Definition**
-for i = 1:n,
-    k = i
-    for j = i+1:n, if a[j] < a[k], k = j
-    → invariant: a[k] smallest of a[i..n]
-    swap a[i,k]
-    → invariant: a[1..i] in final position
-end
+
 
 **Key Concepts**
 * 
@@ -140,12 +130,8 @@ end
 ***
 ### Insertion
 **Definition**
+Starting with the second element in the array, position it in order in the previous elements. 
 
-for i = 2:n,
-    for (k = i; k > 1 and a[k] < a[k-1]; k--) 
-        swap a[k,k-1]
-    → invariant: a[1..i] is sorted
-end
 **Key Concepts**
 * 
 
@@ -154,7 +140,7 @@ end
 **Techniques**
 
 **Resources**
-
+[GeeksforGeeks](http://geeksquiz.com/insertion-sort/)
 ***
 ### Radix
 **Definition**
@@ -204,5 +190,5 @@ function sink(a,i,n):
 **Techniques**
 
 **Resources**
-
+[GeeksforGeeks](http://geeksquiz.com/heap-sort/)
 ***
